@@ -1,3 +1,25 @@
+Repository structure:
+VisforAI26_Bumblebee/
+├── ai-interactions/                  
+│   ├── phase2/                         # Phase2 AI interactions, Done by Mykhailo and Olha
+│   │   └── ...        
+│   ├── phase1_ai_interaction_log.md    # Phase1 AI interactions, Done by Ivanna 
+│   └── all other files                 # Phase1 AI interactions, Done by Günter
+│
+├── data/          
+│   └── all provided files              # embeddings created during Phase 1 by no AI pair 
+│
+├── scr/             
+│   ├── ai_pair Ivanna Pshenychna/      # Phase1, AI pair, results by Ivanna
+│   │   └── all provided files
+│   └── all other files                 # code used in Phase1 by no-ai pair
+│    
+├── README.md   
+├── ai_reflection_midpoint.md           # Phase 1 ai reflection by AI-pair 
+├── team-info.json
+├── workload.json
+└── all other files                     # Phase 1 results/visualisations by no-ai pair
+
 Phase I:
 
     No AI Pair:
