@@ -33,6 +33,15 @@ Phase I:
         Ivanna Pshenychna k12148365
         Günter Platzer k8326299
 
+Phase II:
+
+    No AI Pair:
+        Ivanna Pshenychna k12148365
+        Günter Platzer k8326299
+    AI Pair:
+        Mykhailo Barabash k12232091
+        Olha Yehorova k12140598
+
 Our task: 
 CLIP prompt sensitivity: 
 we attempted to investigate how does the wording of text prompt change CLIP's prediction. 
