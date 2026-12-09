@@ -10,7 +10,9 @@
   - Expanded the analysis of the original research question.
 
 ### Phase 2
-- ...
+- Two pairs pursued different directions in this phase.
+- Humman-only pair investigated image features and image/text parts that affect predictions.
+- AI-assisted pair investigated embeddings produced from images and texts.
 
 ### a. Did AI suggest questions or directions that the human-only pair did not consider?
 - **Phase 1:** AI helped expand the existing idea and broaden the analysis.
@@ -18,13 +20,13 @@
   - Some suggestions were interesting and useful, but they still required refinement and evaluation by the human team.
 
 ### b. Did the human-only pair pursue interesting directions that the AI pair overlooked?
-- **Phase 2:** ...
+- **Phase 2:** human-only used masking of image parts and words to find relevant parts of images and texts.
 
 ---
 
 ## 2. How did the visualization designs developed by the two pairs differ?
 
-- ...
+- In both phases, visualisations made with AI assistance tend to have more details and decorative elements: labels, highlights, grids.
 
 ### a. Did AI facilitate the exploration of design alternatives, implementation, or refinement?
 - Although AI sometimes went off track, it helped us implement ideas (or quickly try and reject them) much faster.
