@@ -362,3 +362,11 @@ info = alt.Chart(df_text).mark_text(align="right", baseline="bottom", fontSize=1
 - With about 100 images per class, the KDE is a smoothed view. A bimodal or heavy-tailed curve is not necessarily a template effect.
 - The cell creates about 16k rows of density data and needs the VegaFusion transformer that your imports already enable. Lower `N_PAIRS` or the grid size (150) if it gets slow.
 ```
+
+### Interaction 
+Person: Olha Yehorova 
+
+Most of the interactions were based on providing a short summary of what we already have, my ideas for visualisation and what questions I want to be answered by the vis. After resieving the output it was carefully analyzed and then I asked to correct sertain mistakes which I found. 
+I also played with feeding the output of one LLM to another and see what new ideas another tool can give me. 
+After I achived some satisfying results my teamate took over, you can see his interactions later above. 
+ 
