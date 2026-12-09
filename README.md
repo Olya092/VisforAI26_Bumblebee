@@ -57,3 +57,5 @@ Model: CLIP https://huggingface.co/docs/transformers/en/model_doc/clip
 
 Dataset: CIFAR-100 https://cave.cs.toronto.edu/kriz/cifar.html
 
+Final Video : https://drive.google.com/file/d/1v-VT4C-gVka8lE0ErveMxP457RMc-S-8/view
+
