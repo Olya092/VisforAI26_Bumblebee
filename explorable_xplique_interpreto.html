@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Was hat CLIP gelernt?</title>
+<title>What has CLIP learned?</title>
 <style>
 body{font-family:system-ui,sans-serif;max-width:700px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}
 h1{text-align:center}h2{margin-top:48px}
@@ -11,25 +11,25 @@ button img{width:64px;height:64px;image-rendering:pixelated;display:block}
 .row{display:grid;grid-template-columns:190px 1fr 60px;gap:8px;align-items:center;margin:4px 0}
 .bar{height:18px;background:#e8710a;transition:width .3s}
 </style></head><body>
-<h1>Was hat CLIP gelernt?</h1>
-<p>CLIP hat aus Paaren von Bildern und Texten gelernt, was zusammenpasst.
-Um ein Bild zu erkennen, vergleicht es das Bild mit vielen Sätzen und wählt den passendsten.</p>
+<h1>What has CLIP learned?</h1>
+<p>CLIP learned from pairs of images and texts which ones belong together.
+To recognize an image, it compares the image with many sentences and picks the best match.</p>
 
-<h2>Probier es aus</h2>
-<p>Wähle ein Bild und eine Formulierung. Die Balken zeigen die fünf wahrscheinlichsten von 100 Begriffen.</p>
+<h2>Try it out</h2>
+<p>Choose an image and a phrasing. The bars show the five most likely of 100 terms.</p>
 <div id="images"></div>
 <div id="templates"></div>
 <p id="truth"></p>
 <p><img id="heat" alt="Heatmap" style="width:224px;height:224px"><br>
-<small>Rot: Wird dieser Bereich verdeckt, sinkt der Wert für die richtige Klasse am stärksten (Occlusion mit Xplique).</small></p>
+<small>Red: When this area is covered, the score for the correct class drops the most (occlusion with Xplique).</small></p>
 <div id="bars"></div>
 
-<h3>Welche Wörter zählen? (interpreto)</h3>
-<p>Jedes Wort wird einmal weggelassen. Orange: Ohne das Wort passt der Satz schlechter zum Bild. Blau: Er passt ohne das Wort besser.</p>
+<h3>Which words matter? (interpreto)</h3>
+<p>Each word is left out once. Orange: without the word, the sentence fits the image worse. Blue: without the word, it fits better.</p>
 <div id="words"></div>
 
-<h2>Macht die Formulierung einen Unterschied? (xplique)</h2>
-<p>Anteil richtig erkannter Testbilder je Formulierung (<span id="n"></span> Bilder, 100 Klassen).</p>
+<h2>Does the phrasing make a difference? (xplique)</h2>
+<p>Share of test images recognized correctly per phrasing (<span id="n"></span> images, 100 classes).</p>
 <div id="acc"></div>
 
 <script>
