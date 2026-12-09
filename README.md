@@ -3,8 +3,7 @@ Repository structure:
 VisforAI26_Bumblebee/
 │
 ├── ai-interactions/                  
-│   ├── phase2/                         # Phase2 AI interactions, Done by ...
-│   │   └── ...        
+│   ├── phase2_ai_interaction_log.md    # Phase2 AI interactions, Done by Mykhailo and Olha      
 │   ├── phase1_ai_interaction_log.md    # Phase1 AI interactions, Done by Ivanna 
 │   └── all other files                 # Phase1 AI interactions, Done by Günter
 │
@@ -22,8 +21,8 @@ VisforAI26_Bumblebee/
 ├── team-info.json
 ├── workload.json
 ├── visualisations.ipynb / .html        # Most interesting visualisations from Phase 1 of no-AI pair
-├── visualisations_phase2.ipynb / .html # Most interesting visualisations from Phase 1+2 of AI pair
-└── explorable_xplique_interpreto.html  # Phase 2 results/visualisations withe xplique and interpreto by no-ai pair
+├── visualisations_phase2.ipynb         # Most interesting visualisations from Phase 1+2 of AI pair
+└── explorable_xplique_interpreto.html  # Phase 2 results/visualisations withe xplique and interpreto by no-ai pair (by Günter)
 └── all other files                     # Phase 1 results/visualisations by no-ai pair
 
 
