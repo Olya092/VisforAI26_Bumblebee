@@ -16,13 +16,14 @@ VisforAI26_Bumblebee/
 │   └── all other files                 # code used in Phase1 by no-ai pair
 │    
 ├── README.md
+├── AIforVis26_Bumblebee.pdf            # slides for final submission 
 ├── ai_reflection_final.md              # final overall reflection
 ├── ai_reflection_midpoint.md           # Phase 1 ai reflection by AI-pair 
 ├── team-info.json
 ├── workload.json
 ├── visualisations.ipynb / .html        # Most interesting visualisations from Phase 1 of no-AI pair
 ├── visualisations_phase2.ipynb         # Most interesting visualisations from Phase 1+2 of AI pair
-└── explorable_xplique_interpreto.html  # Phase 2 results/visualisations withe xplique and interpreto by no-ai pair (by Günter)
+├── explorable_xplique_interpreto.html  # Phase 2 results/visualisations withe xplique and interpreto by no-ai pair (by Günter)
 └── all other files                     # Phase 1 results/visualisations by no-ai pair
 
 
