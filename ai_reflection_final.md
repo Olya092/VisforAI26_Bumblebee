@@ -41,10 +41,10 @@
 
 ## 3. Did both pairs reach similar findings?
 
-- ...
+- Both pairs discovered more or less similar patterns. In Phase 2 AI pair was consentrated on general, broader picture and human pair took a smaller set to work with.  
 
 ### a. Did either pair discover findings that the other pair overlooked?
-- ...
+
 
 ### b. Did AI contribute to any misinterpretations?
 - ...
@@ -78,13 +78,13 @@ We mainly used AI in four ways:
 - Nevertheless, with a human in the loop, AI helped us achieve results that would have been considerably more difficult and time-consuming to produce independently.
 
 ### a. At which stages of the process was AI most helpful or least helpful, and why?
-- ...
+- AI was helpfull implemeting the simple ideas quickly. It help generate ideas , and see which ideas wouldn't work out. It annoyed us sometimes by providing additional "features" to the vis that were not asked for and were incorrect/unnesesary.  
 
 ### b. Where was human intervention particularly important, and why?
-- ...
+- Human in the loop was always important. Expesially when LLM was starting to work in another direction and you had to put it back on track.
 
 ### c. How did your way of working with AI evolve throughout the process, and what best practices did you discover?
-- ...
+- I wouldn't say that our way evolve anyhow. We had a simple strategy: write direct, concrete prompts, analize results, corect, and in case needed ask another LLm for second opinion. 
 
 ---
 
